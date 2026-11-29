@@ -97,6 +97,14 @@ wise because when the reels are on the main grid it ensures u get a good preview
 - **Default, every reel and TikTok: Crop.** The last camera move eases to a stop (about 1.4 s, never a cut while
   moving), then the frame closes into a centred 760 px square on white over 0.9 s, hairline marks round it, and one
   mono line fades in under it (`name · url`). Holds 2 s, about 4.4 s in all. No logo, no spec stack, no chip.
+- **Whole piece, centred, with air: never cut by the square** (the client, 26 Nov 2026, on a pendant reel: "i dont like how
+  the tip goes off the frame, make these centered in the final square"; on a wall set: "hate this crop and these are too
+  close"). The square is centred on the piece (not the frame), sized so the whole piece fills at most 76% of it (12% clear
+  on every side), and nothing of the piece touches the square's edge. Pendants are the one exception: the canopy may meet
+  the top edge. A group shot (a wall set, an exploded set, a family) keeps clear room between the parts in the closing
+  pose too: about one part-width apart, never crowding. The crop ending does the fit (`box=` piece bbox or `mask=` alpha,
+  `hang=` for pendants) and refuses a cover that cuts or crowds the piece (`cover_check`). If the square needs more room
+  than the vertical frame has, take the tail from the 16:9 master.
 - **The cover is that last frame.** Upload the crop's final frame as the reel's cover (Instagram and TikTok both show
   a centred 3:4 window on the profile grid; the square and its line sit inside it), so every grid tile is the piece in
   a square on white and the grid reads as one studio. `studio.cover(tail, name, url)` returns it.
@@ -133,7 +141,7 @@ look like they came from the same studio decide which background u think is best
 6. `grade` + `unify` ran; the world is grey and the piece carries the colour.
 7. Frame 1 is the piece; no title card; no flicker, spins or jump cuts; length within the limit. **A reel of 90 s or
    more is a hard fail** (no music on Instagram).
-8. Ends on the crop (section 7) and the cover is its last frame; never a card or a cut while moving.
+8. Ends on the crop (section 7) and the cover is its last frame; never a card or a cut while moving. The cover shows the whole piece centred with 12% air, parts in a group never crowded.
 9. No clipping or interference in the piece (standing rule).
 10. Checked side by side against the last approved reel: it looks like the same studio.
 11. Site cards: a loop from the card kit, same fill, framing and size as the rest (section 9).
