@@ -37,6 +37,11 @@ look and feel great is the work (client reference, 25 Nov).
   with research and pro practice (sources listed). `scripts/composition_check.py` measures it on any image or video
   (rubric gate G12); give its output to the blind reviewer too.
 
+- `references/site-direction.md`: WEBSITE DIRECTION (30 Nov 2026): the client's correction of the black site
+  (type, colour, homepage tiers by real maturity, navigation, image plates, case studies, accession numbers).
+  For the website it wins over `studio-look.md`, which is kept unchanged as the earlier white look. The rubric
+  and composition benchmarks are unchanged.
+
 - `references/studio-look.md`: THE LOOK GUIDE (26 Nov 2026), a hard rule for every reel, TikTok, video, post,
   still, sheet and page: two font families in four cuts, one palette, fixed logo sizes, frame layout, motion rules,
   the site-card end card, and a 10-line gate. Nothing is shown or posted until it passes that gate.
